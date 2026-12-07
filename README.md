@@ -1,2 +1,8 @@
-# sliding-puzzles-new-zealand-terms
-Sliding Puzzles: New Zealand – Terms &amp; Conditions
+# Sliding Puzzles: New Zealand – Terms & Conditions
+
+Official Terms & Conditions for the **Sliding Puzzles: New Zealand** mobile game by Kael Visions.
+
+- **Last updated:** December 2026
+- **Contact:** kael.visions@gmail.com
+
+This repository hosts the Terms & Conditions page linked from the game and its Google Play listing.
